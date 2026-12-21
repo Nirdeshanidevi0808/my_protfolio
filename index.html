@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nirdeshani Devi | COPA Portfolio</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: #1a252f;
+            color: #fff;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            color: #00d2d3;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #00d2d3;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1a252f, #2c3e50);
+            color: #fff;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #d1d8e0;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #00d2d3;
+            color: #1a252f;
+            padding: 10px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #01a3a4;
+            color: #fff;
+        }
+
+        /* Section Common Styles */
+        section {
+            padding: 60px 10%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #1a252f;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: #00d2d3;
+            margin: 8px auto 0;
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        .about-box {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        /* Skills Grid */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+            text-align: center;
+            border-top: 4px solid #00d2d3;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #1a252f;
+        }
+
+        /* Contact Section */
+        .contact-box {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .contact-box p {
+            font-size: 1.1rem;
+            margin: 10px 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a252f;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+            nav a {
+                margin: 0 10px;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <h1>Nirdeshani Devi</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h2>Hello, I am Nirdeshani Devi</h2>
+        <p>ITI Trainee | Trade: COPA (Computer Operator and Programming Assistant)</p>
+        <a href="#contact" class="btn">Contact Me</a>
+        <img src="./s/WhatsApp Image 2026-12-08 at 11.30.07 PM.jpeg"class="img-fluid-circle shadow" alt="nirdeshanidevi"width="200" height=""600>
+
+    </div>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-box">
+            <p>
+                Mera naam <strong>Nirdeshani Devi</strong> hai. Main <strong>COPA (Computer Operator and Programming Assistant)</strong> trade ki student hoon. Mujhe computer applications, web designing (HTML/CSS), database management, aur office automation tools par kaam karne ka shauk hai. Main naye technical skills seekhne aur practical projects banane ke liye hamesha tayar rehti hoon.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Web Designing</h3>
+                <p>HTML5, CSS3, Responsive Single Page Layouts</p>
+            </div>
+            <div class="card">
+                <h3>MS Office Suite</h3>
+                <p>MS Word, Excel (Formulas & Charts), PowerPoint</p>
+            </div>
+            <div class="card">
+                <h3>Database & Accounting</h3>
+                <p>MS Access, MySQL Basics, Tally Prime</p>
+            </div>
+            <div class="card">
+                <h3>Programming & IT</h3>
+                <p>JavaScript Basics, Python Basics, Hardware & Networking</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">Practice Projects</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Personal Portfolio</h3>
+                <p>HTML aur CSS ka use karke banaya gaya single-page responsive website.</p>
+            </div>
+            <div class="card">
+                <h3>Student Marksheet</h3>
+                <p>MS Excel formulas (IF, SUM, AVERAGE) se bana automated marksheet template.</p>
+            </div>
+            <div class="card">
+                <h3>Office Database</h3>
+                <p>MS Access mein employee aur inventory data manage karne ka simple system.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Contact Details</h2>
+        <div class="contact-box">
+            <p><strong>Name:</strong> Nirdeshani Devi</p>
+            <p><strong>Trade:</strong> COPA (ITI)</p>
+            <p><strong>Email:</strong> nirdeshanidevi@example.com</p>
+            <p><strong>Location:</strong> Uttar Pradesh, India</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Nirdeshani Devi | COPA Portfolio. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
